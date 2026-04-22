@@ -36,21 +36,37 @@ export default defineConfig({
             alt: 'Azoth Logo',
         },
         nav: [
-            { text: 'Arcanum', link: '/about' },
+            { text: 'Get Started', link: '/intro' },
+            { text: 'Mental Model', link: '/MENTAL-MODEL' },
+            { text: 'Hypermedia', link: '/hypermedia' },
         ],
         sidebar: [
             {
                 text: 'Get Started',
                 items: [
-                    { text: 'Intro', link: '/intro' },
+                    { text: 'Introduction', link: '/intro' },
                 ]
-            }
-
-            // { text: 'About', link: '/about' },
-            // { text: 'Compose', link: '/compose' },
-            // { text: 'Component', link: '/component' },
-            // { text: 'Async', link: '/async' },
-
+            },
+            {
+                text: 'Core Concepts',
+                items: [
+                    { text: 'Mental Model', link: '/MENTAL-MODEL' },
+                    { text: 'Hypermedia', link: '/hypermedia' },
+                ]
+            },
+            {
+                text: 'Async Patterns',
+                items: [
+                    { text: 'Rendering Patterns', link: '/async-rendering-patterns' },
+                    { text: 'Data Patterns', link: '/ASYNC-PATTERNS' },
+                ]
+            },
+            {
+                text: 'API Reference',
+                items: [
+                    { text: 'Maya Runtime', link: '/maya' },
+                ]
+            },
         ],
 
         socialLinks: [

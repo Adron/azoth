@@ -5,7 +5,7 @@ Channels can be:
 - used as components via `<Channel/>`
 
 ::: tip Channel output needs to be DOM, not raw data
-Output content needs to be passable `node.append()`, or be resolvable to a value that can be appended (e.g. an Array gets mapped). See [compose](../jsx/compose) docs for more details.
+Output content needs to be passable `node.append()`, or be resolvable to a value that can be appended (e.g. an Array gets mapped). See compose docs for more details.
 :::
 
 ```jsx
