@@ -2,7 +2,14 @@
   "permissions": {
     "allow": [
       "Bash(ls:*)",
-      "Bash(npx vitepress:*)"
+      "Bash(npx vitepress:*)",
+      "Edit(/.claude/skills/azoth-jsx-conventions/**)",
+      "Edit(/.claude/skills/azoth-component-design/**)",
+      "Edit(/.claude/skills/azoth-vitest-patterns/**)",
+      "Edit(/.claude/skills/azoth-doc-style/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/adron/Codez/WorksRealEstate/azoth/.claude"
     ]
   }
 }
